@@ -1,0 +1,1214 @@
+fileFormatVersion: 2
+guid: 191ff2b06a0ee4f01b238bdf60abf53a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JanceFinal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c211b61561af64e4085582c483eedd8f
+      internalID: -403258878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_1
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c054c5b0565174346ad63a7fa56ed194
+      internalID: -1290337667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_2
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee2b86dc06dcf4874a715c83b24e1733
+      internalID: -1143179591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_3
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20dbd00aef23146e3ae42894fc9d2dbb
+      internalID: 1369809796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_4
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f8981260a9f4a9c83c966d9b68d427
+      internalID: 557466160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_5
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a702668c2d744bbaa95614159b7697a
+      internalID: 802505110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_6
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706db55372a204d6f81c4181856a6c8e
+      internalID: 648590015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_7
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 1773
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42bd2d86c1c5d43218566519828dd8c2
+      internalID: -1662785731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836d61b7feab34640a3ae64f5cb0476c
+      internalID: -702120022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_9
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5857c1f805a44d1d8b1f3fd065bfe22
+      internalID: -2094266482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_10
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9185bacb13360464da95a6d5406815c5
+      internalID: 820821937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_11
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c085f3e8c6d047c19f5a706f28b9c25
+      internalID: -785243199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_12
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13710d75456b4e43a1adb8fe7be6eaf
+      internalID: 1478061635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_13
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eb63edecc7224ad195c0f35fac6ed1e
+      internalID: -1521620329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_14
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7ae5b80a99a4920bce7af5dfa0529b
+      internalID: -1292547885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_15
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 1498
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde59e49c7d5440f698427c6fe1f785f
+      internalID: 1012305988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1158532e94b443618dbdeb04574c4e6
+      internalID: 1891438061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3dfa5f8850b44be7bec92abb8cf70c6
+      internalID: -354811300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_18
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2fd0ed203054be1b276e0d884fb704
+      internalID: 1866319795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_19
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08e0ecd06d4242aea212b37e3e615fa
+      internalID: 773323415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_20
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33103dafb9034f1bafa75339ff98f4c
+      internalID: -740163818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_21
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c588071aee99477e8c6d114b7faa939
+      internalID: 1862531594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_22
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4493fa219d3aa44a5bfb7c3a8c2a47c7
+      internalID: -379745788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_23
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 1223
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7e8381cbd86441018aa10853e534b3f
+      internalID: 1985381874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c04a5e9fc504399b1a060ca0a7bb2e
+      internalID: 885241717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_25
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3071ae1759e84bcbac2a4ac758f0990
+      internalID: -392540946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_26
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046f1bfa3635744eeadd9dbba8030128
+      internalID: -1471622433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_27
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e996bc17020d497ca14f5031890ff8a
+      internalID: 477001021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_28
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf914ff73c464f66847a688ff6e4673
+      internalID: 1024568052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_29
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c59f19ba170847f0ab082d13d71515a
+      internalID: -1493867340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_30
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee405b977f924e7d87e836d4b76ddbb
+      internalID: -1169926688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_31
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 948
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5179d2b69b44327ae039220ea398bf
+      internalID: 1577274974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b8c7a70029a43f5904dae8cd5803d4
+      internalID: -504868984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_33
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6722d5c86ff234fc6904d8263b9ab125
+      internalID: -178965163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_34
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2643ccef43b934ed19f7ff31ef9e1c0c
+      internalID: -39653435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_35
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ba0edcebcef46d088455023801311b
+      internalID: -200408292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_36
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68d3ed13f3454dcf864c6eed67e0826
+      internalID: 1843742846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_37
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31c2889cc07e479cbe7df78325ef973
+      internalID: 2096331916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_38
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f9d81e1d90c49fe8581670e4c91d5c
+      internalID: 1781825070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_39
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 673
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d610617fe2264eeb956b5bb55f5bfe9
+      internalID: 892157725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4dfbc013aa27499bb3ee9f865858b07
+      internalID: -4552396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6d8fa0364db4023a2b4e8ce6ad9a80
+      internalID: -831869797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_42
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1debd05ef62ba445c82a25c0673b6a52
+      internalID: 250469880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_43
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e862566f5b7f2455cb62c79381b37300
+      internalID: -199528121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_44
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9469ada207d84e588b2f76a689fb385
+      internalID: -880774057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_45
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fd36bc5961c47858e6b9163f855fff
+      internalID: -1902962217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_46
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2770fdd7b6d4b42a0676d55269b5fa
+      internalID: -440833826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_47
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 398
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0257fdeb1a5dd490cbedc6e18747d608
+      internalID: 1765605765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 123
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcac05cdcfb3c491084f1a9652e9d578
+      internalID: -168860552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JanceFinal_49
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 123
+        width: 500
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9379cd1513c24fd0b290d1e1d533edb
+      internalID: 980929354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      JanceFinal_0: -403258878
+      JanceFinal_1: -1290337667
+      JanceFinal_10: 820821937
+      JanceFinal_11: -785243199
+      JanceFinal_12: 1478061635
+      JanceFinal_13: -1521620329
+      JanceFinal_14: -1292547885
+      JanceFinal_15: 1012305988
+      JanceFinal_16: 1891438061
+      JanceFinal_17: -354811300
+      JanceFinal_18: 1866319795
+      JanceFinal_19: 773323415
+      JanceFinal_2: -1143179591
+      JanceFinal_20: -740163818
+      JanceFinal_21: 1862531594
+      JanceFinal_22: -379745788
+      JanceFinal_23: 1985381874
+      JanceFinal_24: 885241717
+      JanceFinal_25: -392540946
+      JanceFinal_26: -1471622433
+      JanceFinal_27: 477001021
+      JanceFinal_28: 1024568052
+      JanceFinal_29: -1493867340
+      JanceFinal_3: 1369809796
+      JanceFinal_30: -1169926688
+      JanceFinal_31: 1577274974
+      JanceFinal_32: -504868984
+      JanceFinal_33: -178965163
+      JanceFinal_34: -39653435
+      JanceFinal_35: -200408292
+      JanceFinal_36: 1843742846
+      JanceFinal_37: 2096331916
+      JanceFinal_38: 1781825070
+      JanceFinal_39: 892157725
+      JanceFinal_4: 557466160
+      JanceFinal_40: -4552396
+      JanceFinal_41: -831869797
+      JanceFinal_42: 250469880
+      JanceFinal_43: -199528121
+      JanceFinal_44: -880774057
+      JanceFinal_45: -1902962217
+      JanceFinal_46: -440833826
+      JanceFinal_47: 1765605765
+      JanceFinal_48: -168860552
+      JanceFinal_49: 980929354
+      JanceFinal_5: 802505110
+      JanceFinal_6: 648590015
+      JanceFinal_7: -1662785731
+      JanceFinal_8: -702120022
+      JanceFinal_9: -2094266482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
